@@ -43,22 +43,6 @@ To cancel while selecting, simply right-click.
 <img width="897" height="525" alt="Chưa đặt tên-3" src="https://github.com/user-attachments/assets/0700d7e4-df8e-4272-805e-a281e18ab995" />
 
 
-## OCR Mode
-
-* Tesseract (local recognition)
-
-* AI-powered recognition (by sending images to an AI model)
 
 Not all AI models can process images! It depends on the provider and the model's capabilities.
-
-Here are some models known to work with image inputs:
-
-* Google: gemini-1.5-flash, gemini-2.0-flash, etc
-
-* OpenAI: gpt-4o-mini, gpt-4.1-nano, gpt-4o, etc
-
-* XAI: grok-2-vision-1212
-
-* Perplexity: sonar, etc
-
 
